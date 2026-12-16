@@ -1,3 +1,5 @@
+> This example was made for an earlier version of Firedrill and is no longer maintained. Firedrill now tests web apps with AI users: see https://firedrill.run and https://docs.firedrill.run.
+
 # Purchase request agent with CrewAI and OpenAI
 
 A three-role CrewAI workflow compares supplier quotes for a synthetic purchase request, checks stock and budget, and drafts a proposal for a named human decision. The model cannot approve or place an order. A deterministic store checks the recommendation against current quotes and requires explicit approval before a local purchase order is recorded.
